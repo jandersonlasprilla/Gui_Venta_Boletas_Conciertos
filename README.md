@@ -1,6 +1,6 @@
 #  CaliPass — Sistema de Gestión de Venta de Boletas para Conciertos
 
-Aplicación de escritorio desarrollada en **Java Swing** bajo una **arquitectura por capas**, diseñada para gestionar la venta de boletería de conciertos próximos con identidad visual inspirada en plataformas líderes de boletería (`#FFFFFF`, `#F4F6F8`, `#1F262D`, `#026CDF`, `#0152AD`).
+Aplicación de escritorio desarrollada en **Java Swing** bajo una **arquitectura por capas**, diseñada para gestionar la venta de boletería de conciertos próximos con identidad visual inspirada en plataformas líderes de boletería.
 
 ---
 
